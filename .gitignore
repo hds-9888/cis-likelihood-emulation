@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / tooling
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Data, models, results (large / regenerable / potentially sensitive)
+data/
+models/
+results/
+
+# SLURM logs (top-level and inside slurm/)
+slurm-*.out
+slurm/slurm-*.out
+
+# MCMC chain outputs (large)
+chains/
+chains_simulator/
+
+# Defense-in-depth: artifact extensions even if outside data/models/results/chains
+*.pkl
+*.pt
+*.npy
+*.npz
+models_es/
+
+# Background-job completion markers (scratch)
+*_DONE*.txt
+
+# Run logs, build scratch, and regenerable analysis outputs
+logs/
+builds
+already_complete=FALSE
+_gp_retrain.out
+_gp_retrain_partial.json
+verification_report.csv
+
+# ONS source workbook: public + re-downloadable 2.8MB binary; provenance
+# (URL + sha256) is recorded in build_ons_population.py instead
+ukpopestimatesmid2020on2021geography.xls
+
+# Archived pre-switch (fork-version) artefacts — moved by rename, git state unchanged
+forkversion_archive/
+
+# Pre-simulator-switch (pre-2026-07-27) history-matching working notes: their
+# fork-era numbers and sim-74 failure narrative are contradicted by the
+# post-switch results, so they are retained locally for reference and
+# deliberately NOT published.
+docs/history_matching_status.tex
+docs/history_matching_status.pdf
+docs/wave1_situation_breakdown.tex
+docs/wave1_situation_breakdown.pdf
